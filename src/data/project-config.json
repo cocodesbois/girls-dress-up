@@ -1,0 +1,38 @@
+{
+  "identity": {
+    "id": "girls-dress-up",
+    "name": "Girls Dress Up",
+    "shortName": "Girls Dress",
+    "description": "Dress up women characters with outfits and accessories.",
+    "homeLabel": "Girls Dress Up home",
+    "previewLabel": "Preview of the selected outfit on a woman character",
+    "brandKicker": "GIRLS",
+    "brandName": "DRESS UP",
+    "downloadFilename": "girls-dress-up.png",
+    "basePath": "./",
+    "iconSource": "assets/branding/starter-icon.png"
+  },
+  "pwa": {
+    "themeColor": "#b14c2b",
+    "backgroundColor": "#fbf4e3"
+  },
+  "appearance": {
+    "paletteId": "terracotta-studio"
+  },
+  "defaults": {
+    "preferredPresetId": null,
+    "initialCategory": null
+  },
+  "composition": {
+    "layers": [{ "type": "base" }]
+  },
+  "categories": [],
+  "requiredCategories": [],
+  "requiredCategoryGroups": [],
+  "incompatibleCategories": [],
+  "numberedImport": {
+    "filenameAliases": [],
+    "triggerCategories": [],
+    "defaults": {}
+  }
+}
