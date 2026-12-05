@@ -19,6 +19,27 @@
     "public/images/thumbnails/pant002.png": "fe977c256780451f1532d8559937c7cc4e60bac16876fc8383b97ab01853b78d",
     "public/images/thumbnails/pub002.png": "b0931d4dd08e737ffb32328cfe3c9bccf365092542840742c289023b2bcc8419",
     "public/images/thumbnails/shoes002.png": "b3918e82052fc6e5987dd029ba671cc52c9d22f5d0ce992e58a062400a132a14",
-    "public/images/thumbnails/top002.png": "5881e65c65b0e9b9891a0e1653b54591a1b8f4d33e274c3f1ce2cb6264468c78"
+    "public/images/thumbnails/top002.png": "5881e65c65b0e9b9891a0e1653b54591a1b8f4d33e274c3f1ce2cb6264468c78",
+    "assets/sprites/bijou003.png": "f47eea326d0cc21b9325b0babcd563d973f09eeaab6febecdd9748ac461c3521",
+    "public/images/thumbnails/bijou003.png": "839b3bff3cdaf598b4bc357317fb2adbae49405cc9d20fb2b8f180ac71d3ef40",
+    "assets/sprites/hair003.png": "7a1de70b18262533097b5e438e88fbedba6bcab6d648f5ae9d2ca65b51759662",
+    "public/images/thumbnails/hair003.png": "11e150b476cb17e74d876fe167b0f3862bdb58d81e0afc7c4a89b4759bce7191",
+    "assets/sprites/top003.png": "d0d47fa188cbe2c184c3f11f1568c40df39987af16bf83d3525a7bfc7a58c39f",
+    "public/images/thumbnails/top003.png": "3573fdc633e3c989bfb76196cf3608b468abea99f263016487ff51035a421833",
+    "assets/sprites/pant003.png": "90fd71b39fefc897f3a5fa4eeab312741fc7affafa837866f3b801f0c0ebe2eb",
+    "public/images/thumbnails/pant003.png": "4b9081634e17ac4e97149df14a8e3e36659fa0ac572d711310f5ddfd43304505",
+    "assets/sprites/pub003.png": "2a32466dfcc0e539453bb88fb983c75ef165ca5f2197a7e12fef29500fc98500",
+    "public/images/thumbnails/pub003.png": "59c9c483406f8cf1b9765eae8d22269ab8a09e30843a5bdbf204f4bb4b5ed69b",
+    "assets/sprites/shoes003.png": "c20fd7bcc031d39b2531e0d71b5c415eead2913740635622448114f01ce790c0",
+    "public/images/thumbnails/shoes003.png": "08f7841f9149bc636c777a3e85887d1fa2d71b50451d8d84a70633b4b9afd7cd",
+    "assets/sprites/tatoo003.png": "f4aa6db1978a709c9430aac7fe6e6ce02876cdb38f313da9e17b7748f78cc5c8",
+    "public/images/thumbnails/tatoo003.png": "d700d3841b589f3272222095af2141b6aee40c3c1eb90ccf11bc4489a3725bfb",
+    "public/images/optimized/bijou003.webp": "61ef64c8749156116861cb0ede6a5d25d8ec3c69042371c0e4a0b7444950ed05",
+    "public/images/optimized/hair003.webp": "2ad820c5f0c25786b533b7c89c3a236adf7b32c76a15cefe0f3dbfcafac101bd",
+    "public/images/optimized/top003.webp": "95b865da2f4061fa9dc87e1a758a0aba5cc7e5a689e2715a33833c47fbc2b129",
+    "public/images/optimized/pant003.webp": "063869e52a5b5911d2833d3f51cbc87235ed40283983e000605797754008396f",
+    "public/images/optimized/pub003.webp": "3644ee04795e22f2ff002af8ce9c1785454455d63f43dd6625191e0e66f88465",
+    "public/images/optimized/shoes003.webp": "a3708b895895579cef0aab38aa69b4f86dc0df5819bff04a078d8e3fbc109f82",
+    "public/images/optimized/tatoo003.webp": "30c336e8d87ba0216ea6ea8790a0286bca9c66f5bd82231887c0c0206e44a9c5"
   }
 }
