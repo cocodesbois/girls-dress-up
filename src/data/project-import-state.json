@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "assets": {
+    "assets/sprites/background.png": "92a480796ec50dbdfc102aaa97f1bab2ce5b118b39408c2e9337d478acb93813",
+    "assets/sprites/body.png": "bd65aa4144557d347050c2d1a592165b3729f552f7444f75d9daeecea9b83c12",
+    "assets/sprites/hair002.png": "68be92f78e2d9e7c50ca902c88096d5cf001ca36f993dfe850b05d5dd2103678",
+    "assets/sprites/pant002.png": "ff0de8aeaaeb058f8e862bd629ca68a22e1bc5f64e7b3cc94cfd3fb011ab156b",
+    "assets/sprites/pub002.png": "095d3c92c65ce269e9da3b503d455588e9c436766f0e48ddfbbda84a4aa8738d",
+    "assets/sprites/shoes002.png": "af97e9c5189aa32a8cec943aed9c514d3820ff568738092c7d5d5396e7cbd6b6",
+    "assets/sprites/top002.png": "3ee33fe41177a8ac03a2482522b7287419fb30054a42dac0fb13a9f506d9edd2",
+    "public/images/optimized/background.webp": "5fe6a9db6e5167568ddb55a916d4e5eb3441a19b52096b78fbce01faa22b7805",
+    "public/images/optimized/body.webp": "f955591ff44c306b3e00fad42b802c773600f7e86270d2823fbfbe88d1de7690",
+    "public/images/optimized/hair002.webp": "3d9e965d9c1738b26ca007d27b63d517e3c9580415a79ec154eb475401b5d115",
+    "public/images/optimized/pant002.webp": "c7e516c298d7213aa84ac04ff7ff74e84b52d64930232cdc07e86c9371b65d6b",
+    "public/images/optimized/pub002.webp": "3797fb7f1bb24a147e4e1d06231d65e8b0386c1de18449ad23360bf46bf3f57e",
+    "public/images/optimized/shoes002.webp": "55ef5f8d2007236d7b6ffbf5db31d7ff7f0ca3ff48b52c503f50f0ffaa55bb21",
+    "public/images/optimized/top002.webp": "d77851248a0a07794eefe40c8765429608668c839297618867fb203fb19eb8ed",
+    "public/images/thumbnails/hair002.png": "79a2aa6cf583a6a33be0d48cc3269298b62240e4d9d838ec990bae8d8c4a09d9",
+    "public/images/thumbnails/pant002.png": "fe977c256780451f1532d8559937c7cc4e60bac16876fc8383b97ab01853b78d",
+    "public/images/thumbnails/pub002.png": "b0931d4dd08e737ffb32328cfe3c9bccf365092542840742c289023b2bcc8419",
+    "public/images/thumbnails/shoes002.png": "b3918e82052fc6e5987dd029ba671cc52c9d22f5d0ce992e58a062400a132a14",
+    "public/images/thumbnails/top002.png": "5881e65c65b0e9b9891a0e1653b54591a1b8f4d33e274c3f1ce2cb6264468c78"
+  }
+}

@@ -20,14 +20,75 @@
     "paletteId": "terracotta-studio"
   },
   "defaults": {
-    "preferredPresetId": null,
-    "initialCategory": null
+    "preferredPresetId": "002",
+    "initialCategory": "hair"
   },
   "composition": {
-    "layers": [{ "type": "base" }]
+    "layers": [
+      {
+        "type": "base"
+      },
+      {
+        "type": "category",
+        "category": "tatoo"
+      },
+      {
+        "type": "category",
+        "category": "bijou"
+      },
+      {
+        "type": "category",
+        "category": "pub"
+      },
+      {
+        "type": "category",
+        "category": "shoes"
+      },
+      {
+        "type": "category",
+        "category": "pant"
+      },
+      {
+        "type": "category",
+        "category": "top"
+      },
+      {
+        "type": "category",
+        "category": "hair"
+      }
+    ]
   },
-  "categories": [],
-  "requiredCategories": [],
+  "categories": [
+    {
+      "id": "bijou",
+      "label": "Bijou"
+    },
+    {
+      "id": "hair",
+      "label": "Hair"
+    },
+    {
+      "id": "pant",
+      "label": "Pant"
+    },
+    {
+      "id": "pub",
+      "label": "Pub"
+    },
+    {
+      "id": "shoes",
+      "label": "Shoes"
+    },
+    {
+      "id": "tatoo",
+      "label": "Tatoo"
+    },
+    {
+      "id": "top",
+      "label": "Top"
+    }
+  ],
+  "requiredCategories": ["hair", "pub"],
   "requiredCategoryGroups": [],
   "incompatibleCategories": [],
   "numberedImport": {

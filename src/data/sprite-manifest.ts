@@ -10,8 +10,8 @@ import type * as Types from "../types";
 const spriteManifest: Types.SpriteManifest = {
   "version": 1,
   "document": {
-    "width": 1024,
-    "height": 1536
+    "width": 3322,
+    "height": 3254
   },
   "settings": {
     "scale": 0.5,
@@ -23,17 +23,57 @@ const spriteManifest: Types.SpriteManifest = {
       "file": "images/optimized/background.webp",
       "x": 0,
       "y": 0,
-      "width": 1024,
-      "height": 1536,
-      "sourceHash": "33efb9368a0d136bca0260d405bc4c3dc68dde5e"
+      "width": 3322,
+      "height": 3254,
+      "sourceHash": "cc68e1061b5314d4943f582b6c0855876076a3c5"
     },
     "assets/sprites/body.png": {
       "file": "images/optimized/body.webp",
-      "x": 296,
-      "y": 161,
-      "width": 428,
-      "height": 1268,
-      "sourceHash": "b72600887c9900a7ba2ae99bb5fd96d568fe50b0"
+      "x": 1211,
+      "y": 612,
+      "width": 1131,
+      "height": 2049,
+      "sourceHash": "908a15518b056dba13fb73ac702be8877d6e1366"
+    },
+    "assets/sprites/hair002.png": {
+      "file": "images/optimized/hair002.webp",
+      "x": 1202,
+      "y": 589,
+      "width": 454,
+      "height": 511,
+      "sourceHash": "149c417fce9a7cf7936510e53e6d8667b7d3e288"
+    },
+    "assets/sprites/pant002.png": {
+      "file": "images/optimized/pant002.webp",
+      "x": 1148,
+      "y": 1425,
+      "width": 600,
+      "height": 1265,
+      "sourceHash": "c166736521b4d3b95445f2b7bcfcd7a6841bbe1c"
+    },
+    "assets/sprites/pub002.png": {
+      "file": "images/optimized/pub002.webp",
+      "x": 1611,
+      "y": 1520,
+      "width": 45,
+      "height": 62,
+      "sourceHash": "1e3611aba218bbb3ec99a5864aeb85ffbef8cd75"
+    },
+    "assets/sprites/shoes002.png": {
+      "file": "images/optimized/shoes002.webp",
+      "x": 1259,
+      "y": 2420,
+      "width": 440,
+      "height": 252,
+      "sourceHash": "888d1c9f2d09ffc06bafac91a02c9afbcdca722c"
+    },
+    "assets/sprites/top002.png": {
+      "file": "images/optimized/top002.webp",
+      "x": 1339,
+      "y": 931,
+      "width": 316,
+      "height": 411,
+      "sourceHash": "ef9c004f9fe64bf59e9fc47382e543629f543a3d"
     }
   }
 };
