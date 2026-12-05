@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Reference-inspired feminine eye with iris shadow</title>
+  <rect width="512" height="512" fill="#ffffff"/>
+  <defs>
+    <clipPath id="eye">
+      <path d="M99 277C199 206 357 211 451 295C360 405 192 419 99 277Z"/>
+    </clipPath>
+    <clipPath id="iris">
+      <circle cx="281" cy="303" r="73"/>
+    </clipPath>
+  </defs>
+  <path fill="#111111" d="M58 139C141 58 329 62 425 115C435 121 442 135 437 143C311 97 164 87 58 139Z"/>
+  <path fill="#111111" d="M174 196C271 156 397 192 463 266C376 196 270 179 174 196Z"/>
+  <path fill="#ffffff" d="M99 277C199 206 357 211 451 295C360 405 192 419 99 277Z"/>
+  <g clip-path="url(#eye)">
+    <circle cx="281" cy="303" r="91" fill="#111111"/>
+    <circle cx="281" cy="303" r="73" fill="#298dd6"/>
+    <path clip-path="url(#iris)" fill="#10283d" d="M208 230H354V308Q281 279 208 308Z"/>
+    <circle cx="281" cy="303" r="45" fill="#111111"/>
+    <circle cx="307" cy="276" r="18" fill="#ffffff"/>
+  </g>
+  <path fill="none" stroke="#111111" stroke-width="9" stroke-linecap="round" d="M119 302C204 421 355 405 441 307"/>
+  <g fill="#111111">
+    <path d="M115 259C97 237 88 213 58 190C90 195 118 207 145 239Z"/>
+    <path d="M146 241C124 222 118 188 96 164C134 171 151 197 174 223Z"/>
+    <path d="M180 224C158 202 162 178 143 154C179 166 188 188 206 215Z"/>
+    <path d="M23 235C73 252 74 231 110 216C239 166 391 209 477 298C357 227 213 222 108 275L129 335C82 289 74 264 23 235Z"/>
+  </g>
+</svg>

@@ -10,7 +10,7 @@
     "brandName": "DRESS UP",
     "downloadFilename": "girls-dress-up.png",
     "basePath": "./",
-    "iconSource": "assets/branding/starter-icon.png"
+    "iconSource": "assets/branding/starter-icon.svg"
   },
   "pwa": {
     "themeColor": "#b14c2b",
