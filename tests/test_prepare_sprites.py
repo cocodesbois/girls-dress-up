@@ -573,6 +573,20 @@ class PrepareSpritesTest(unittest.TestCase):
 
     def test_starter_exports_use_canonical_names(self):
         module, _, _ = load_module()
+        project = json.loads(
+            (SCRIPTS_DIR.parent / "src" / "data" / "project-config.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        if project["identity"]["id"] == "ranma-dress-up":
+            self.assertEqual(
+                module._parse_import_name("anything_shoes001.png", project),
+                ("shoes", "shoes001", "001"),
+            )
+            self.assertEqual(
+                module._parse_import_name("anything_tops001.png", project),
+                ("tops", "top001", "001"),
+            )
         starter = {"categories": [{"id": "shoes"}], "numberedImport": {"filenameAliases": []}}
         self.assertEqual(
             module._parse_import_name("anything_shoes001.png", starter),
