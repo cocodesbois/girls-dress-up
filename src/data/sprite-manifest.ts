@@ -35,6 +35,14 @@ const spriteManifest: Types.SpriteManifest = {
       "height": 53,
       "sourceHash": "a1113ec9c385ff4bc0b44bf9ec444332410cde65"
     },
+    "assets/sprites/bijou005.png": {
+      "file": "images/optimized/bijou005.webp",
+      "x": 1380,
+      "y": 912,
+      "width": 130,
+      "height": 65,
+      "sourceHash": "a3531a65c95ce19349a1514878f5f666179d3530"
+    },
     "assets/sprites/body.png": {
       "file": "images/optimized/body.webp",
       "x": 1211,
@@ -50,6 +58,14 @@ const spriteManifest: Types.SpriteManifest = {
       "width": 318,
       "height": 254,
       "sourceHash": "986466729689c23d71f80d18666ba27c7dbf44b7"
+    },
+    "assets/sprites/bra005.png": {
+      "file": "images/optimized/bra005.webp",
+      "x": 1349,
+      "y": 935,
+      "width": 304,
+      "height": 263,
+      "sourceHash": "39b0cca2d5fba9ae9e3c08db89170619bcfaa915"
     },
     "assets/sprites/hair002.png": {
       "file": "images/optimized/hair002.webp",
@@ -74,6 +90,14 @@ const spriteManifest: Types.SpriteManifest = {
       "width": 462,
       "height": 658,
       "sourceHash": "b88630171fc6f9d3190ca5173878926ff693921e"
+    },
+    "assets/sprites/hair005.png": {
+      "file": "images/optimized/hair005.webp",
+      "x": 1207,
+      "y": 538,
+      "width": 492,
+      "height": 770,
+      "sourceHash": "1eaab53b9bc8e79a10447ac0c33980383db88100"
     },
     "assets/sprites/pant002.png": {
       "file": "images/optimized/pant002.webp",
@@ -131,6 +155,14 @@ const spriteManifest: Types.SpriteManifest = {
       "height": 232,
       "sourceHash": "53c88860723ee4c103be2ac225bfe0aa2452c72a"
     },
+    "assets/sprites/shoes005.png": {
+      "file": "images/optimized/shoes005.webp",
+      "x": 1250,
+      "y": 2275,
+      "width": 458,
+      "height": 408,
+      "sourceHash": "34bd0bd753bf363a0c7ac1afbb301d22936f339c"
+    },
     "assets/sprites/slip004.png": {
       "file": "images/optimized/slip004.webp",
       "x": 1415,
@@ -138,6 +170,14 @@ const spriteManifest: Types.SpriteManifest = {
       "width": 334,
       "height": 135,
       "sourceHash": "8c065589a9e79e5057545a585330c7efb72566f0"
+    },
+    "assets/sprites/slip005.png": {
+      "file": "images/optimized/slip005.webp",
+      "x": 1422,
+      "y": 1475,
+      "width": 323,
+      "height": 114,
+      "sourceHash": "7290d5c273b664b9a2e3cd0ac9146c4eeb67cf07"
     },
     "assets/sprites/tatoo003.png": {
       "file": "images/optimized/tatoo003.webp",
@@ -154,6 +194,14 @@ const spriteManifest: Types.SpriteManifest = {
       "width": 478,
       "height": 960,
       "sourceHash": "70e04c184c807c549d7e57b17cef6c0d2384cb6d"
+    },
+    "assets/sprites/tights005.png": {
+      "file": "images/optimized/tights005.webp",
+      "x": 1263,
+      "y": 1686,
+      "width": 479,
+      "height": 974,
+      "sourceHash": "4fc51d6977c10a20af40eb632b03e1395e40a688"
     },
     "assets/sprites/top002.png": {
       "file": "images/optimized/top002.webp",

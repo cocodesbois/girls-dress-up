@@ -55,6 +55,24 @@
     "public/images/optimized/shoes004.webp": "73d85262dad55b9d9f5194a3d79b6fc30805b36b15b786c91ba986581535f8f7",
     "public/images/optimized/tights004.webp": "255997f8c876e2f88b89a3d923925c013fe074e427e6ed9f0d71163122590ef8",
     "public/images/optimized/slip004.webp": "9303ed7214f9940a6992210370cea8ba72abb198e8f2c921c433e7cf2c4c2af1",
-    "public/images/optimized/bra004.webp": "9186034fdaceaaa221f61a90817a2ee97e4069b165e036ed3bca51b6847e1df3"
+    "public/images/optimized/bra004.webp": "9186034fdaceaaa221f61a90817a2ee97e4069b165e036ed3bca51b6847e1df3",
+    "assets/sprites/shoes005.png": "1bbd55ec7914840d558dc6f753fee56cbdc0bd7d152afc903fe26d946b240230",
+    "public/images/thumbnails/shoes005.png": "a20fa978e9c1e807d99ea8be6f2f4f22b26999c7298d6095492a7be536fb257f",
+    "assets/sprites/bra005.png": "8080039b795245dce3fe4b7c261962ae926fcdb746a24ac6e22a32bf2f1f5605",
+    "public/images/thumbnails/bra005.png": "a8d77b76fa9705649ef2683cbd6ad90bbacddf51566e7c16bc5bdba828530684",
+    "assets/sprites/slip005.png": "fbc732074c02e0e6a59e0973fa2e1d9f5a3eb12e1a2c0bada5f3558fc3a91b0b",
+    "public/images/thumbnails/slip005.png": "54c0949f5638313bcdcf2b99ac3f246ffb4bb2beb2a6d9d40318f5c0c8a01a63",
+    "assets/sprites/tights005.png": "c2c46356d345eae2acdc85e8993d9d7582fc6eaa35e91bd49f0fe27480a3d2a7",
+    "public/images/thumbnails/tights005.png": "09793aebcd9f3ef80881c76273a636e9e1af37198224e3eb6b6560ad1e580394",
+    "assets/sprites/bijou005.png": "9e050bc61bc589586ded74a1e678b71d761893096bdb0405346c49e4eb689e8b",
+    "public/images/thumbnails/bijou005.png": "f50cf2b70b50ef8dd952ab1a615b8777ce5c1893b0fef8d9b060b866f3452828",
+    "assets/sprites/hair005.png": "9e1168a4e5b9863600b785a5d2b4b36baeffae95aae7a80e9aca783f4828cad8",
+    "public/images/thumbnails/hair005.png": "25936f217340f565b7f6773cb80fec564662ef92fe299e301e4d6e93566074aa",
+    "public/images/optimized/shoes005.webp": "fecc78288b38a1fb4c555f2c3d82a51ab41e7a7cb5a7716d0ae8326cf29286c2",
+    "public/images/optimized/bra005.webp": "b30702fac5f248e1a61347c19233ea58c5c530024d21bfd75adeda51a13d7719",
+    "public/images/optimized/slip005.webp": "de6889fe9fda4429321c8c34c6eb213ca673a164282a913ead3f7ceb9dfc1952",
+    "public/images/optimized/tights005.webp": "cc7096bf45b1d782ae597db0f15a0faaea242049a5621954f10e216dea618455",
+    "public/images/optimized/bijou005.webp": "acbe2e70be4c2f4505f804fe5469ebced7762ac8768530c13c700c8856241a63",
+    "public/images/optimized/hair005.webp": "6e42d927026c83013352fd890d5750ea61399d6737a94c1f364f46d02f4683d0"
   }
 }
