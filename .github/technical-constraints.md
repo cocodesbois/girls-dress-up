@@ -54,7 +54,10 @@
 - Keep PWA metadata in `pwa`, separately from the page palette.
   `pwa.themeColor` updates browser theme metadata and the web manifest on build.
   After changing `pwa.backgroundColor` or `identity.iconSource`, run
-  `python scripts/generate-icons.py`. Do not hand-edit generated icons,
+  `python scripts/generate-icons.py` (dependencies in
+  `scripts/requirements-icons.txt`). Edit `assets/branding/starter-icon.svg`
+  for the eye artwork; its sibling PNG and all public icons are generated
+  without added padding. Do not hand-edit generated icons,
   optimized images or the sprite manifest.
 - The scaffold omits tests that assert Ranma's specific catalog, preset IDs and
   exclusion rules; shared UI, rendering, loading, catalog-validation and

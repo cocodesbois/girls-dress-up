@@ -11,13 +11,13 @@ Artwork and other third-party materials may have separate rights.
 
 ## Install and run
 
-Use Node.js 22.18+ in the 22.x line, or 24.11+, and Python with Pillow for
-artwork tooling. From this app's root directory, install dependencies and start
+Use Node.js 22.18+ in the 22.x line, or 24.11+, and Python with Pillow and resvg-py
+for artwork and icon tooling. From this app's root directory, install dependencies and start
 the development server:
 
 ```powershell
 npm ci
-python -m pip install Pillow
+python -m pip install -r scripts/requirements-icons.txt
 npm run dev
 ```
 
@@ -148,6 +148,15 @@ page palette. Vite includes `themeColor` in browser metadata and the web
 manifest on build. After changing `backgroundColor` or `identity.iconSource`,
 regenerate icons with `python scripts/generate-icons.py`, then rebuild and
 deploy to publish the updated metadata and icons.
+
+The eye icon's editable source is `assets/branding/starter-icon.svg`. Install
+its raster tooling with `python -m pip install -r scripts/requirements-icons.txt`,
+then run the icon generator. SVG artwork is rendered directly at each output
+size without added padding; the generator also updates its 256px sibling PNG
+preview and preserves a vector favicon. The ICO contains 16px, 32px and 48px
+frames; the PNG favicon is 32px, and app icons are 180px, 192px and 512px.
+The approved eye artwork includes a white background, independent of the PWA
+background color (which supplies the backdrop for transparent artwork).
 
 ## Add a new outfit
 
