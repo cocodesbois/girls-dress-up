@@ -62,7 +62,15 @@
       },
       {
         "type": "category",
+        "category": "gloves"
+      },
+      {
+        "type": "category",
         "category": "top"
+      },
+      {
+        "type": "category",
+        "category": "dress"
       },
       {
         "type": "category",
@@ -78,6 +86,14 @@
     {
       "id": "bra",
       "label": "Bra"
+    },
+    {
+      "id": "dress",
+      "label": "Dress"
+    },
+    {
+      "id": "gloves",
+      "label": "Gloves"
     },
     {
       "id": "hair",
@@ -114,7 +130,7 @@
   ],
   "requiredCategories": ["hair", "pub"],
   "requiredCategoryGroups": [],
-  "incompatibleCategories": [],
+  "incompatibleCategories": [["top", "dress"]],
   "numberedImport": {
     "filenameAliases": [],
     "triggerCategories": [],

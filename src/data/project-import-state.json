@@ -73,6 +73,21 @@
     "public/images/optimized/slip005.webp": "de6889fe9fda4429321c8c34c6eb213ca673a164282a913ead3f7ceb9dfc1952",
     "public/images/optimized/tights005.webp": "cc7096bf45b1d782ae597db0f15a0faaea242049a5621954f10e216dea618455",
     "public/images/optimized/bijou005.webp": "acbe2e70be4c2f4505f804fe5469ebced7762ac8768530c13c700c8856241a63",
-    "public/images/optimized/hair005.webp": "6e42d927026c83013352fd890d5750ea61399d6737a94c1f364f46d02f4683d0"
+    "public/images/optimized/hair005.webp": "6e42d927026c83013352fd890d5750ea61399d6737a94c1f364f46d02f4683d0",
+    "assets/sprites/hair006.png": "6fad72fbb4f0052d63308ca9623c664251fcce124e71661a0b391667883277ee",
+    "public/images/thumbnails/hair006.png": "a4cbcc564b58120b240b0418d3c018fb28f01099e79d46be7f24043ede21e1cc",
+    "assets/sprites/gloves006.png": "c9c053024e9a6a48440a434817813efa348411671fc6b92663783858ed7e74c8",
+    "public/images/thumbnails/gloves006.png": "f7c61f11a4ef1cd2e385a9f16af58c8d1e213d7889aef5ae11a0b4f795792e42",
+    "assets/sprites/dress006.png": "ce227c5f71aa997c533decc1b90942a309eadabca5648c9cc9636c10851d507e",
+    "public/images/thumbnails/dress006.png": "b0101fcf9cc8870fd17ea99f2516a351c72b13a89552ed97876eb53b482b1bec",
+    "assets/sprites/shoes006.png": "a231c077081f71536d04b578614794d9e7d7bf682520d60ba1cd2f4556ec7318",
+    "public/images/thumbnails/shoes006.png": "bd966e9bf75037a79929d7e771c2ddf84b30d9208c598abae4339a282044019b",
+    "assets/sprites/tights006.png": "6805f125c36a09080e39a776dbdc85d69f4a5b09de475da90daa4e4282c07a35",
+    "public/images/thumbnails/tights006.png": "2919d6268bb30cf522fe20e02dc67b1330a76ee4502fd8a1636c1042c14345f1",
+    "public/images/optimized/hair006.webp": "0c8d1213087df4268a5c2c021c53556f0c71578fcf4ddd47b2abb115b6acaa58",
+    "public/images/optimized/gloves006.webp": "84516e2b9e0ee6e722dfc844f72f7c8e7235d1ec7bf3e4ca527087d6db798175",
+    "public/images/optimized/dress006.webp": "bb36fa3c2886fc4669f00d3b804045cab695629830dbab883fb086f1b828434a",
+    "public/images/optimized/shoes006.webp": "5c63c2af65ef0eb137016a71e788ff23f54c7ce8603efb59761e371d62aebe17",
+    "public/images/optimized/tights006.webp": "729372bd5c88e71642736503565c834c65516a14a16e6c95b9e5d1a4f973679f"
   }
 }

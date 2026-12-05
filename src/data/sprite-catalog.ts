@@ -64,6 +64,24 @@ incompatibleCategories: projectConfig.incompatibleCategories.map((pair: string[]
       placement: sharedSpritePlacement,
     },
 {
+      id: "dress006",
+      category: "dress",
+      label: "Dress 006",
+      source: "assets/sprites/dress006.png",
+      thumbnailSource: "images/thumbnails/dress006.png",
+      thumbnail: { x: 1232, y: 885, width: 527, height: 734 },
+      placement: sharedSpritePlacement,
+    },
+    {
+      id: "gloves006",
+      category: "gloves",
+      label: "Gloves 006",
+      source: "assets/sprites/gloves006.png",
+      thumbnailSource: "images/thumbnails/gloves006.png",
+      thumbnail: { x: 1210, y: 947, width: 1131, height: 838 },
+      placement: sharedSpritePlacement,
+    },
+{
   "id": "hair002",
   "category": "hair",
   "label": "Hair 002",
@@ -105,6 +123,16 @@ incompatibleCategories: projectConfig.incompatibleCategories.map((pair: string[]
       source: "assets/sprites/hair005.png",
       thumbnailSource: "images/thumbnails/hair005.png",
       thumbnail: { x: 1207, y: 538, width: 492, height: 770 },
+      placement: sharedSpritePlacement,
+      hairPosition: "back",
+    },
+{
+      id: "hair006",
+      category: "hair",
+      label: "Hair 006",
+      source: "assets/sprites/hair006.png",
+      thumbnailSource: "images/thumbnails/hair006.png",
+      thumbnail: { x: 1259, y: 467, width: 363, height: 457 },
       placement: sharedSpritePlacement,
       hairPosition: "back",
     },
@@ -196,6 +224,15 @@ incompatibleCategories: projectConfig.incompatibleCategories.map((pair: string[]
       placement: sharedSpritePlacement,
     },
     {
+      id: "shoes006",
+      category: "shoes",
+      label: "Shoes 006",
+      source: "assets/sprites/shoes006.png",
+      thumbnailSource: "images/thumbnails/shoes006.png",
+      thumbnail: { x: 1256, y: 2419, width: 443, height: 254 },
+      placement: sharedSpritePlacement,
+    },
+    {
       id: "tatoo003",
       category: "tatoo",
       label: "Tatoo 003",
@@ -265,6 +302,16 @@ incompatibleCategories: projectConfig.incompatibleCategories.map((pair: string[]
       thumbnailSource: "images/thumbnails/tights005.png",
       thumbnail: { x: 1263, y: 1686, width: 479, height: 974 },
       placement: sharedSpritePlacement,
+    },
+  
+    {
+      id: "tights006",
+      category: "tights",
+      label: "Tights 006",
+      source: "assets/sprites/tights006.png",
+      thumbnailSource: "images/thumbnails/tights006.png",
+      thumbnail: { x: 1259, y: 1675, width: 494, height: 985 },
+      placement: sharedSpritePlacement,
     }
   ],
 "outfits": [
@@ -318,6 +365,19 @@ incompatibleCategories: projectConfig.incompatibleCategories.map((pair: string[]
         shoes: "shoes005",
         slip: "slip005",
         tights: "tights005"
+      },
+    },
+  
+    {
+      id: "006",
+      label: "Outfit 006",
+      items: {
+        dress: "dress006",
+        gloves: "gloves006",
+        hair: "hair006",
+        pub: "pub002",
+        shoes: "shoes006",
+        tights: "tights006"
       },
     }
   ]
