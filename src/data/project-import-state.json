@@ -103,6 +103,8 @@
     "public/images/optimized/hair007.webp": "c318fd3d1fddb309824a73f46c3aa89a86fc7b5af5e4f405c8ef34c9a94ee15e",
     "public/images/optimized/gloves007.webp": "a22cb6a18690d0254a076599c253532b3d3839c25888f271f9f6cc1b7aaefa5a",
     "public/images/optimized/tights007.webp": "b6ae44d563133b7fbe11b13695cdaf88573339be1e7b9717f96a272dda2274cf",
-    "public/images/optimized/dress007.webp": "d3c341a6d7eba07e34089887f37aba467abcbd3cddced75c210a8b7c30f7d51d"
+    "public/images/optimized/dress007.webp": "d3c341a6d7eba07e34089887f37aba467abcbd3cddced75c210a8b7c30f7d51d",
+    "assets/sprites/background002.png": "91262f3ce925b8b88f5cb0a785ac54423417a27d54f5ca75a51714c3c9430455",
+    "public/images/optimized/background002.webp": "fe657c5c0aedae8f219cb366e097ff83e4f9f2b2a683a6bb99dcd8fc4587bab8"
   }
 }
