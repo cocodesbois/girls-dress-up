@@ -75,6 +75,14 @@ const spriteManifest: Types.SpriteManifest = {
       "height": 734,
       "sourceHash": "837b0bcafc2a45ad43a387613c39264dde9e0ded"
     },
+    "assets/sprites/dress007.png": {
+      "file": "images/optimized/dress007.webp",
+      "x": 1343,
+      "y": 1020,
+      "width": 441,
+      "height": 665,
+      "sourceHash": "85d3d7afe6a2d05d5a50a828d33a00f01f445a51"
+    },
     "assets/sprites/gloves006.png": {
       "file": "images/optimized/gloves006.webp",
       "x": 1210,
@@ -82,6 +90,14 @@ const spriteManifest: Types.SpriteManifest = {
       "width": 1131,
       "height": 838,
       "sourceHash": "053810039f945247b1f4b494d739fa97b5634d9c"
+    },
+    "assets/sprites/gloves007.png": {
+      "file": "images/optimized/gloves007.webp",
+      "x": 1739,
+      "y": 963,
+      "width": 597,
+      "height": 172,
+      "sourceHash": "065426fa89c735b2ceff69404021867ca721cffe"
     },
     "assets/sprites/hair002.png": {
       "file": "images/optimized/hair002.webp",
@@ -122,6 +138,14 @@ const spriteManifest: Types.SpriteManifest = {
       "width": 363,
       "height": 457,
       "sourceHash": "c1d4add379ce540bfcd1b6b90e41ee227747ef27"
+    },
+    "assets/sprites/hair007.png": {
+      "file": "images/optimized/hair007.webp",
+      "x": 1287,
+      "y": 590,
+      "width": 343,
+      "height": 525,
+      "sourceHash": "07258b78a9e9ee0dc8e44de2eeb29dbe6c1626c2"
     },
     "assets/sprites/pant002.png": {
       "file": "images/optimized/pant002.webp",
@@ -195,6 +219,14 @@ const spriteManifest: Types.SpriteManifest = {
       "height": 254,
       "sourceHash": "982631ccb3d7763a32821e5b2c32869c75bcf618"
     },
+    "assets/sprites/shoes007.png": {
+      "file": "images/optimized/shoes007.webp",
+      "x": 1258,
+      "y": 2530,
+      "width": 441,
+      "height": 149,
+      "sourceHash": "cedd053b855c842be9d9094dc9080aae14058e06"
+    },
     "assets/sprites/slip004.png": {
       "file": "images/optimized/slip004.webp",
       "x": 1415,
@@ -242,6 +274,14 @@ const spriteManifest: Types.SpriteManifest = {
       "width": 494,
       "height": 985,
       "sourceHash": "a1466b52b07c9f9e1793cc917dcd0e9732358758"
+    },
+    "assets/sprites/tights007.png": {
+      "file": "images/optimized/tights007.webp",
+      "x": 1263,
+      "y": 1793,
+      "width": 261,
+      "height": 867,
+      "sourceHash": "bb4bb4386c046138c6686cb212ff85fecf5fb32b"
     },
     "assets/sprites/top002.png": {
       "file": "images/optimized/top002.webp",

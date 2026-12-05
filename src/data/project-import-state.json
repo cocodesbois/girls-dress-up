@@ -88,6 +88,21 @@
     "public/images/optimized/gloves006.webp": "84516e2b9e0ee6e722dfc844f72f7c8e7235d1ec7bf3e4ca527087d6db798175",
     "public/images/optimized/dress006.webp": "bb36fa3c2886fc4669f00d3b804045cab695629830dbab883fb086f1b828434a",
     "public/images/optimized/shoes006.webp": "5c63c2af65ef0eb137016a71e788ff23f54c7ce8603efb59761e371d62aebe17",
-    "public/images/optimized/tights006.webp": "729372bd5c88e71642736503565c834c65516a14a16e6c95b9e5d1a4f973679f"
+    "public/images/optimized/tights006.webp": "729372bd5c88e71642736503565c834c65516a14a16e6c95b9e5d1a4f973679f",
+    "assets/sprites/shoes007.png": "901f63738d3a233660ca9f64a9413cc0f6705d578ddeb100a0d93757954342ab",
+    "public/images/thumbnails/shoes007.png": "4b5b54ead08a84c9dcc62090fe6b6cf92369d289b482d06a7699a21962a0d872",
+    "assets/sprites/hair007.png": "1cc54a5c7ca17a22f1590ab1e806cb8ca656eb3fe4a877083e04f3ea81f405d2",
+    "public/images/thumbnails/hair007.png": "19b3464162b737bec5a95804c68a7774063d9536abbfc4855205c956fbf5bcfd",
+    "assets/sprites/gloves007.png": "f7c2cfb7658b29bba95dcf194b02a7258e6230d04e93edaf86cffc998bcbca2f",
+    "public/images/thumbnails/gloves007.png": "558ab2f332754fe8495ec0fef44661da6dfbbc15de5546e030e2aa086efeb36e",
+    "assets/sprites/tights007.png": "f406ad01d0c9286f13f318e66ec02c7eea332a05845424ca48b072a7ab129171",
+    "public/images/thumbnails/tights007.png": "cd8e362945b05b60fa6aab7406163a7ebac86ea6e07d94e30388e7c219ad361d",
+    "assets/sprites/dress007.png": "f450107e75cc7e6106ceab5354b5eeef5041c4b3b25840c9c505a142d25aae5e",
+    "public/images/thumbnails/dress007.png": "be4187f44d4c83b8eb0c773a18356eb1aef3a16a5cfc1c5178f18c1dbf0b1278",
+    "public/images/optimized/shoes007.webp": "a6ee836c5d1e9ea36960726821ff7d9b380905b2f44dbcdc7a8245acfe47e926",
+    "public/images/optimized/hair007.webp": "c318fd3d1fddb309824a73f46c3aa89a86fc7b5af5e4f405c8ef34c9a94ee15e",
+    "public/images/optimized/gloves007.webp": "a22cb6a18690d0254a076599c253532b3d3839c25888f271f9f6cc1b7aaefa5a",
+    "public/images/optimized/tights007.webp": "b6ae44d563133b7fbe11b13695cdaf88573339be1e7b9717f96a272dda2274cf",
+    "public/images/optimized/dress007.webp": "d3c341a6d7eba07e34089887f37aba467abcbd3cddced75c210a8b7c30f7d51d"
   }
 }
