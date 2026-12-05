@@ -40,6 +40,21 @@
     "public/images/optimized/pant003.webp": "063869e52a5b5911d2833d3f51cbc87235ed40283983e000605797754008396f",
     "public/images/optimized/pub003.webp": "3644ee04795e22f2ff002af8ce9c1785454455d63f43dd6625191e0e66f88465",
     "public/images/optimized/shoes003.webp": "a3708b895895579cef0aab38aa69b4f86dc0df5819bff04a078d8e3fbc109f82",
-    "public/images/optimized/tatoo003.webp": "30c336e8d87ba0216ea6ea8790a0286bca9c66f5bd82231887c0c0206e44a9c5"
+    "public/images/optimized/tatoo003.webp": "30c336e8d87ba0216ea6ea8790a0286bca9c66f5bd82231887c0c0206e44a9c5",
+    "assets/sprites/hair004.png": "b39a2d36a32ccaa6c5af5be4888b18d6d9e9a2f255325816a6a6f0a6750539cf",
+    "public/images/thumbnails/hair004.png": "6436a2394dafd0058aca17c1c2f9d67859d6426d529a77669af444383bd2c8c7",
+    "assets/sprites/shoes004.png": "ca2fcddbff0c02b57da247b37f489b339c280918abd02e49ca478d357fa21ef4",
+    "public/images/thumbnails/shoes004.png": "e60d8c26e597d124722b1a58a7da852e1038a199756ea66c89ad48eb0e943cb5",
+    "assets/sprites/tights004.png": "2e5a85fd94f904183a22ba804a91f38e48905b93349bfab71510dcd50d1fdc78",
+    "public/images/thumbnails/tights004.png": "c8a4b7b20e6fa8d04ab500ee800ef409947ac530a83416e056ef12e7a3c792b5",
+    "assets/sprites/slip004.png": "aab81f5f84fe0f484e1e0eeac5b5b7d9b2c7c26aa5508e3597ea48d958ecd855",
+    "public/images/thumbnails/slip004.png": "d5c86c469b50f020f1754ba332a32cfb4fc3f14997cd8a2f9a57acb62f137aff",
+    "assets/sprites/bra004.png": "6d772a5131e95a1e28d543244af4f90643116f52146dd82d99db914c04c71656",
+    "public/images/thumbnails/bra004.png": "b53dc1a620288d5392b6bdfad275441fd6aabe6379bb1099b5552b9d37d6cf06",
+    "public/images/optimized/hair004.webp": "8a66acc5a3e122d902ae8c758f67e7bcf7ca79e85e97cacdd011c6a09871016f",
+    "public/images/optimized/shoes004.webp": "73d85262dad55b9d9f5194a3d79b6fc30805b36b15b786c91ba986581535f8f7",
+    "public/images/optimized/tights004.webp": "255997f8c876e2f88b89a3d923925c013fe074e427e6ed9f0d71163122590ef8",
+    "public/images/optimized/slip004.webp": "9303ed7214f9940a6992210370cea8ba72abb198e8f2c921c433e7cf2c4c2af1",
+    "public/images/optimized/bra004.webp": "9186034fdaceaaa221f61a90817a2ee97e4069b165e036ed3bca51b6847e1df3"
   }
 }

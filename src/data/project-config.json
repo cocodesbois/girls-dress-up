@@ -42,11 +42,23 @@
       },
       {
         "type": "category",
+        "category": "slip"
+      },
+      {
+        "type": "category",
+        "category": "tights"
+      },
+      {
+        "type": "category",
         "category": "shoes"
       },
       {
         "type": "category",
         "category": "pant"
+      },
+      {
+        "type": "category",
+        "category": "bra"
       },
       {
         "type": "category",
@@ -62,6 +74,10 @@
     {
       "id": "bijou",
       "label": "Bijou"
+    },
+    {
+      "id": "bra",
+      "label": "Bra"
     },
     {
       "id": "hair",
@@ -86,6 +102,14 @@
     {
       "id": "top",
       "label": "Top"
+    },
+    {
+      "id": "slip",
+      "label": "Slip"
+    },
+    {
+      "id": "tights",
+      "label": "Tights"
     }
   ],
   "requiredCategories": ["hair", "pub"],

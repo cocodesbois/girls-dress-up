@@ -43,6 +43,14 @@ const spriteManifest: Types.SpriteManifest = {
       "height": 2049,
       "sourceHash": "908a15518b056dba13fb73ac702be8877d6e1366"
     },
+    "assets/sprites/bra004.png": {
+      "file": "images/optimized/bra004.webp",
+      "x": 1339,
+      "y": 930,
+      "width": 318,
+      "height": 254,
+      "sourceHash": "986466729689c23d71f80d18666ba27c7dbf44b7"
+    },
     "assets/sprites/hair002.png": {
       "file": "images/optimized/hair002.webp",
       "x": 1202,
@@ -58,6 +66,14 @@ const spriteManifest: Types.SpriteManifest = {
       "width": 449,
       "height": 491,
       "sourceHash": "5796a18ca2cefe7c6436668477396ce0a70e967a"
+    },
+    "assets/sprites/hair004.png": {
+      "file": "images/optimized/hair004.webp",
+      "x": 1152,
+      "y": 561,
+      "width": 462,
+      "height": 658,
+      "sourceHash": "b88630171fc6f9d3190ca5173878926ff693921e"
     },
     "assets/sprites/pant002.png": {
       "file": "images/optimized/pant002.webp",
@@ -107,6 +123,22 @@ const spriteManifest: Types.SpriteManifest = {
       "height": 195,
       "sourceHash": "091b092ad52568af97cbf80ce9b22b8365e221d9"
     },
+    "assets/sprites/shoes004.png": {
+      "file": "images/optimized/shoes004.webp",
+      "x": 1259,
+      "y": 2458,
+      "width": 441,
+      "height": 232,
+      "sourceHash": "53c88860723ee4c103be2ac225bfe0aa2452c72a"
+    },
+    "assets/sprites/slip004.png": {
+      "file": "images/optimized/slip004.webp",
+      "x": 1415,
+      "y": 1456,
+      "width": 334,
+      "height": 135,
+      "sourceHash": "8c065589a9e79e5057545a585330c7efb72566f0"
+    },
     "assets/sprites/tatoo003.png": {
       "file": "images/optimized/tatoo003.webp",
       "x": 1470,
@@ -114,6 +146,14 @@ const spriteManifest: Types.SpriteManifest = {
       "width": 63,
       "height": 92,
       "sourceHash": "eec0d03d2283f5a31299dfc608874a0d3791657d"
+    },
+    "assets/sprites/tights004.png": {
+      "file": "images/optimized/tights004.webp",
+      "x": 1263,
+      "y": 1700,
+      "width": 478,
+      "height": 960,
+      "sourceHash": "70e04c184c807c549d7e57b17cef6c0d2384cb6d"
     },
     "assets/sprites/top002.png": {
       "file": "images/optimized/top002.webp",
