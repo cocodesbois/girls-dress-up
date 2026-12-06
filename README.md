@@ -3,11 +3,214 @@
 A simple dress-up app for women characters. Create outfits by combining
 clothing and accessories, then save a preview as a PNG.
 
-The app starts with a starter character and background and an empty wardrobe.
-Replace the starter artwork with your own character and outfit images.
+The app includes a character, backgrounds, outfits and clothing. Add your own
+artwork or update the existing images.
 
 The application code and documentation use the MIT License in `LICENSE`.
 Artwork and other third-party materials may have separate rights.
+
+# Make your own dress-up app
+
+This guide walks you through setting up this app, adding your own artwork,
+creating outfits, updating images, and adding bodies or backgrounds. You do
+not need to write a script.
+
+## 1. Set up your project
+
+1. Install [Git](https://git-scm.com/downloads),
+   [Node.js](https://nodejs.org/) 22.18 or newer in the 22.x series, or 24.11
+   or newer, and [Python](https://www.python.org/downloads/). On Windows,
+   allow the Python installer to add Python to PATH. Close and reopen your
+   terminal after installing the tools.
+2. In File Explorer, open the folder where you want to keep your project.
+   Right-click an empty area and choose **Open in Terminal**. The commands in
+   this guide are for PowerShell on Windows. Type each command, press Enter,
+   and wait for it to finish successfully before running the next one.
+3. Download this app and enter its folder:
+
+   ```powershell
+   git clone https://github.com/cocodesbois/girls-dress-up.git
+   Set-Location .\girls-dress-up
+   ```
+
+   If you already have this repository, open a terminal in its folder instead.
+
+4. Install the project tools:
+
+   ```powershell
+   npm ci
+   python -m pip install -r scripts/requirements-icons.txt
+   ```
+
+5. Start the app:
+
+   ```powershell
+   npm run dev
+   ```
+
+   Open the local address printed in the terminal. The app starts with an
+   existing character, backgrounds and outfits. Press **Ctrl+C** in the
+   terminal to stop it. Before importing, stop the app and any build process;
+   start it again afterward.
+
+## 2. Prepare your images
+
+1. Keep a separate backup folder for your original PNGs outside the project.
+   Keep the **complete set**, even after an import succeeds.
+2. Export each piece as a separate, nontransparent PNG. Use the same canvas
+   width, height and character position for every image, even if most of the
+   canvas is transparent.
+3. Give the images lowercase names with no spaces:
+
+   | What it is       | Example filename         |
+   | ---------------- | ------------------------ |
+   | Default body     | `body.png`               |
+   | Default scene    | `background.png`         |
+   | Dress, outfit 10 | `character_dress010.png` |
+   | Shoes, outfit 10 | `character_shoes010.png` |
+   | Another body     | `body002.png`            |
+   | Another scene    | `background003.png`      |
+
+   `character` is an example prefix; you can change it. The word after `_`
+   identifies the clothing category, and the number groups pieces into an
+   outfit. Dress and shoes ending in `010` make outfit `010`. Use only one
+   item per category in each outfit. The prefix is not part of the saved
+   item's ID: `character_dress001.png` becomes `dress001`.
+
+   The same category and number cannot be used twice, even with different
+   prefixes. Numbers such as `1`, `01` and `001` count as the same number.
+   Use a new number for a new outfit.
+
+4. In your project folder, create a folder named `.tmp` if it does not exist.
+   This is a temporary staging folder for images you want to import.
+
+## 3. Back up the existing artwork
+
+This app already has outfits and settings that refer to its artwork. To update
+images while keeping them, first make a complete backup in a **new** folder
+next to the project. From the project terminal, run these commands once:
+
+```powershell
+New-Item -ItemType Directory -Path ..\girls-dress-up-artwork-backup
+Copy-Item .\assets\sprites\*.png ..\girls-dress-up-artwork-backup\
+Get-ChildItem ..\girls-dress-up-artwork-backup\*.png | Where-Object { $_.Name -notmatch '^(body|background)[0-9]*\.png$' } | Rename-Item -NewName { 'character_' + $_.Name }
+```
+
+The last command renames **copies** such as `dress006.png` to
+`character_dress006.png`, which the importer recognizes. Body and background
+names stay unchanged. Do not run these commands into an existing backup
+folder or rename the files in `assets\sprites`. Keep this backup up to date
+as you add artwork.
+
+## 4. Add a new outfit
+
+Use this method to **add** images without removing existing artwork. Clothing
+categories must already exist in your project. To add a new category, use
+[Replace or update existing images](#5-replace-or-update-existing-images)
+instead, adding the new files to the complete set.
+
+1. Back up the new images alongside your other originals. Check their canvas
+   matches the existing artwork. Give each piece the same **new** outfit
+   number, for example `character_dress010.png` and `character_shoes010.png`.
+   Do not reuse the number or filenames of an existing item or outfit.
+2. Stop the app. Make sure `.tmp` contains no leftover PNGs, then copy **only
+   the new images** into it.
+3. Check the planned additions:
+
+   ```powershell
+   python scripts/prepare-sprites.py .\.tmp --outfit 010:hair=hair002,pub=pub002 --dry-run
+   ```
+
+4. If the plan is correct, add the images:
+
+   ```powershell
+   python scripts/prepare-sprites.py .\.tmp --outfit 010:hair=hair002,pub=pub002
+   ```
+
+5. Run `npm run dev` and check the outfit. The import removes successfully
+   imported copies from `.tmp`; keep your originals.
+
+The example reuses existing `hair002` and `pub002`: this project's outfits
+require both a `hair` and a `pub` item. Replace `010` with your new outfit
+number in both commands, and choose existing item IDs if needed. Alternatively,
+include new `character_hair010.png` and `character_pub010.png` in `.tmp` with
+the other pieces and omit `--outfit`. A preset cannot combine `top` and
+`dress`. Review the dry run for missing required or incompatible categories.
+
+## 5. Replace or update existing images
+
+The add command above does **not** overwrite existing images. To change one
+or more images, replace the complete artwork set instead:
+
+1. In the backup created in step 3, update the desired PNGs while keeping their
+   filenames and category and outfit numbers. Include every unchanged image,
+   including `body.png` and `background.png`. To introduce a new category,
+   add its files to this complete set; each new numbered outfit must include
+   the required `hair` and `pub` items and cannot combine `top` with `dress`.
+2. Stop the app. Make sure `.tmp` contains no leftover PNGs, then copy the
+   **entire updated set** from your backup into `.tmp`.
+3. Run the check, review `inputFiles`, `presets` and `removed` in the plan,
+   and apply it only if it is correct:
+
+   ```powershell
+   npm run import:project -- --dry-run
+   npm run import:project
+   ```
+
+4. Start the app with `npm run dev` and check the changes.
+
+**Important:** this is a complete replacement. An existing image omitted from
+`.tmp` is removed from the active artwork, not kept automatically. The importer
+can stop if a saved outfit or setting still refers to an omitted image, or if
+an existing outfit conflicts with the new set. Restore the missing image or
+correct the affected setting before trying again. Do not edit generated images
+directly or delete `src/data/project-import-state.json` to bypass an error. If
+recovery instructions are reported, keep the named recovery folder and
+follow them before retrying.
+
+If clothing overlaps incorrectly, open `src/data/project-config.json` and
+find `composition.layers`. Move a category later in the list to draw it in
+front of earlier categories, keeping the base before clothing. Move existing
+entries rather than replacing the list, and keep commas between entries but
+not after the last one. Hair can have its own front/back setting; see the
+advanced reference below.
+
+## 6. Add another body or background
+
+1. Export a nontransparent PNG using the same canvas size and alignment as
+   your existing artwork. Save it in your backup as, for example,
+   `body002.png` or `background003.png`. Choose a number and filename not
+   already in use.
+2. Stop the app. Make sure `.tmp` contains no leftover PNGs, then copy only
+   the new body or background into it.
+3. Run the incremental check and, if correct, the import:
+
+   ```powershell
+   python scripts/prepare-sprites.py .\.tmp --dry-run
+   python scripts/prepare-sprites.py .\.tmp
+   ```
+
+4. Start the app with `npm run dev`. When there is more than one body or
+   background, the wardrobe offers a selector for it. To **change an
+   existing** body or background instead, use the complete replacement in
+   [step 5](#5-replace-or-update-existing-images).
+
+## If something goes wrong
+
+- **A command is not recognized:** check that Git, Node.js or Python is
+  installed, then reopen the terminal. Make sure it is in the project folder.
+- **The import reports a problem:** read the message, check filenames, canvas
+  sizes, duplicate numbers and outfit rules, then run the same dry run again. Do not apply
+  until the plan is correct.
+- **An import reports incomplete recovery:** keep the named recovery folder
+  and follow its `RECOVERY.txt` instructions. Do not delete the folder or
+  rerun the import first.
+
+For app naming, colors, more import options and recovery details, open the
+reference below. Importing artwork does not change the app's name or icon.
+
+<details>
+<summary>Advanced reference: customization, import options and recovery</summary>
 
 ## Install and run
 
@@ -26,8 +229,8 @@ using the sections below.
 
 ## Replace the starter artwork
 
-Copy the **complete** artwork set into the project-root `.tmp` directory,
-created empty when this project was generated:
+Copy the **complete** artwork set into the project-root `.tmp` directory.
+Create the directory first if it does not exist:
 
 - `body.png` and `background.png` are required defaults. Add optional numbered
   variants such as `body002.png` and `background002.png`; the wardrobe offers
@@ -57,16 +260,15 @@ Review the read-only plan. When it is correct, apply the full replacement and
 review the generated composition:
 
 ```powershell
+npm run import:project -- --dry-run
 npm run import:project
 ```
 
-The first import replaces the starter body and background and creates
-categories, items, presets, thumbnails, optimized images and the manifest from
-the filenames and artwork; do not edit the catalog or declare categories first.
+The replacement creates categories, items, presets, thumbnails, optimized
+images and the manifest from the filenames and artwork; it also preserves
+existing settings and presets where possible.
 Categories and wardrobe rules live in `src/data/project-config.json`; the
 catalog reads them directly from that file.
-On an untouched starter, the initial body/category layer order is only a
-deterministic starting point.
 Open `src/data/project-config.json` and edit `composition.layers` to fix garment
 overlap before running the app:
 
@@ -95,8 +297,7 @@ Keep your originals and the retained `.import-project-*` backups until the
 replacement is verified; follow any reported `RECOVERY.txt` instructions if
 rollback is incomplete.
 
-An untouched starter has empty rules and import settings; its first replacement
-generates initial selections and presets. Replacements preserve configured
+Replacements preserve configured
 category labels and order, item labels and placements, presets, startup
 defaults, wardrobe rules and numbered-import settings, including settings made
 before the first import. They add new numbered groups and missing preset categories; if an
@@ -113,9 +314,8 @@ The importer keeps your relative order for retained layers, removes obsolete
 categories and appends newly discovered ones. Stop dev/build processes during
 apply.
 
-On an untouched starter, `body.png` and `background.png` alone produce an
-empty look and no wardrobe category. Later, remove dependent presets and
-settings first if you intentionally want an empty wardrobe.
+To intentionally remove existing artwork, first update any presets and
+settings that depend on it.
 
 ## Customize the app
 
@@ -206,15 +406,17 @@ added, but cannot be selected in a preset.
 Configured filename aliases take precedence over generic export names and can
 choose a different item ID prefix.
 
-The untouched starter has no trigger categories, so every numbered wearable
-group creates a preset. Optionally, set a nonempty
+The current configuration has no trigger categories, so every numbered wearable
+group creates a preset subject to the required and incompatible category rules.
+Optionally, set a nonempty
 `numberedImport.triggerCategories` list to restrict grouping to groups containing
 one of those categories; other numbered groups are reported as skipped.
 
 Use `--outfit ID:CATEGORY=ITEM,...` to add existing shared items to a triggered
 group, override configured defaults or create a standalone numeric preset. For
-example, append `--outfit 002:hair=hair001` to reuse an existing `hair001`
-instead of importing another hair item. Do not select a different item for a
+example, append `--outfit 010:hair=hair002,pub=pub002` to reuse existing
+`hair002` and `pub002` for a new group instead of importing those items. Do
+not select a different item for a
 category already imported into that group. Repeat `--outfit` for other presets.
 To add selections to an existing preset, explicitly pass its ID with `--outfit`.
 Existing selections and its label are preserved; conflicting selections are
@@ -276,3 +478,5 @@ npm run dev
 `npm run preview` serves the production build. Configure Pages separately
 before deployment, then review alignment, responsive layout, reset, PNG export
 and offline behavior in a browser.
+
+</details>
