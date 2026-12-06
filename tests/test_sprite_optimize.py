@@ -19,6 +19,32 @@ def write_png_header(path, width, height):
 
 
 class SpriteOptimizeTest(unittest.TestCase):
+    def test_manifest_text_emits_typescript_object_literal(self):
+        manifest = {
+            "version": 1,
+            "document": {"width": 100, "height": 80},
+            "settings": {"scale": 0.5, "quality": 85, "lossless": False},
+            "sprites": {
+                "assets/sprites/cape.png": {
+                    "file": "images/optimized/cape.webp",
+                    "x": 1,
+                    "y": 2,
+                    "width": 3,
+                    "height": 4,
+                    "sourceHash": "abc",
+                }
+            },
+        }
+
+        text = sprite_optimize.manifest_text(manifest)
+
+        self.assertIn("const spriteManifest: Types.SpriteManifest = {", text)
+        self.assertIn("version: 1,", text)
+        self.assertIn("document: {", text)
+        self.assertIn('"assets/sprites/cape.png": {', text)
+        self.assertIn("file: \"images/optimized/cape.webp\",", text)
+        self.assertNotIn('"version": 1', text)
+
     def test_load_manifest_accepts_typescript_object_literal_format(self):
         with tempfile.TemporaryDirectory() as directory:
             manifest_path = Path(directory) / "sprite-manifest.ts"
