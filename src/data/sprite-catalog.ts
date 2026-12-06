@@ -183,6 +183,16 @@ const catalog: Catalog = {
       hairPosition: "back",
     },
     {
+      id: "hair009",
+      category: "hair",
+      label: "Hair 009",
+      source: "assets/sprites/hair009.png",
+      thumbnailSource: "images/thumbnails/hair009.png",
+      thumbnail: { x: 1242, y: 591, width: 371, height: 537 },
+      placement: sharedSpritePlacement,
+      hairPosition: "back",
+    },
+    {
       id: "pant002",
       category: "pant",
       label: "Pant 002",
@@ -212,6 +222,15 @@ const catalog: Catalog = {
       source: "assets/sprites/pant008.png",
       thumbnailSource: "images/thumbnails/pant008.png",
       thumbnail: { x: 1306, y: 1428, width: 464, height: 416 },
+      placement: sharedSpritePlacement,
+    },
+    {
+      id: "pant009",
+      category: "pant",
+      label: "Pant 009",
+      source: "assets/sprites/pant009.png",
+      thumbnailSource: "images/thumbnails/pant009.png",
+      thumbnail: { x: 1263, y: 1460, width: 490, height: 1148 },
       placement: sharedSpritePlacement,
     },
     {
@@ -306,6 +325,15 @@ const catalog: Catalog = {
       placement: sharedSpritePlacement,
     },
     {
+      id: "shoes009",
+      category: "shoes",
+      label: "Shoes 009",
+      source: "assets/sprites/shoes009.png",
+      thumbnailSource: "images/thumbnails/shoes009.png",
+      thumbnail: { x: 1261, y: 2489, width: 446, height: 192 },
+      placement: sharedSpritePlacement,
+    },
+    {
       id: "tatoo003",
       category: "tatoo",
       label: "Tatoo 003",
@@ -346,6 +374,15 @@ const catalog: Catalog = {
       source: "assets/sprites/top008.png",
       thumbnailSource: "images/thumbnails/top008.png",
       thumbnail: { x: 1248, y: 929, width: 472, height: 439 },
+      placement: sharedSpritePlacement,
+    },
+    {
+      id: "top009",
+      category: "top",
+      label: "Top 009",
+      source: "assets/sprites/top009.png",
+      thumbnailSource: "images/thumbnails/top009.png",
+      thumbnail: { x: 1245, y: 893, width: 540, height: 503 },
       placement: sharedSpritePlacement,
     },
     {
@@ -495,6 +532,18 @@ const catalog: Catalog = {
         pub: "pub003",
         shoes: "shoes008",
         top: "top008"
+      },
+    },
+  
+    {
+      id: "009",
+      label: "Outfit 009",
+      items: {
+        hair: "hair009",
+        pant: "pant009",
+        pub: "pub003",
+        shoes: "shoes009",
+        top: "top009"
       },
     }
   ],
