@@ -92,6 +92,14 @@ const spriteManifest: Types.SpriteManifest = {
       height: 665,
       sourceHash: "85d3d7afe6a2d05d5a50a828d33a00f01f445a51",
     },
+    "assets/sprites/dress010.png": {
+      file: "images/optimized/dress010.webp",
+      x: 1184,
+      y: 915,
+      width: 1026,
+      height: 888,
+      sourceHash: "a22794abc8e585f1d73dacbe5864be1b90b42b3c",
+    },
     "assets/sprites/gloves006.png": {
       file: "images/optimized/gloves006.webp",
       x: 1210,
@@ -171,6 +179,14 @@ const spriteManifest: Types.SpriteManifest = {
       width: 371,
       height: 537,
       sourceHash: "94e7b46095e9479da0d880bfa5ecf3a8a1514086",
+    },
+    "assets/sprites/hair010.png": {
+      file: "images/optimized/hair010.webp",
+      x: 1196,
+      y: 602,
+      width: 437,
+      height: 667,
+      sourceHash: "7f0806d8e5d692537dc9834000718cb25040783e",
     },
     "assets/sprites/pant002.png": {
       file: "images/optimized/pant002.webp",
@@ -283,6 +299,14 @@ const spriteManifest: Types.SpriteManifest = {
       width: 446,
       height: 192,
       sourceHash: "942b471f1b294360a7c113f92df64bd035e92cf2",
+    },
+    "assets/sprites/shoes010.png": {
+      file: "images/optimized/shoes010.webp",
+      x: 1260,
+      y: 2429,
+      width: 443,
+      height: 260,
+      sourceHash: "efaf98a0357fad48c728ba9c5750d302d74c3cd2",
     },
     "assets/sprites/slip004.png": {
       file: "images/optimized/slip004.webp",

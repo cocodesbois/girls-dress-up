@@ -129,6 +129,15 @@
     "public/images/optimized/hair009.webp": "295358a0520be471f1045fbdc6cb4e8e9c05235bc818fd042484dc36fb2db499",
     "public/images/optimized/top009.webp": "533cabf24f2fe84f4c2c481fbd4ef586b0ed1362ea5db731100f79758fef92dc",
     "public/images/optimized/pant009.webp": "3f9ac45c6f4c1da017df31d328e1df7cbc7fea9777b246f9d0062c74e2fd93f6",
-    "public/images/optimized/shoes009.webp": "89adda23b763d5161726ec406ca3d6ad70125465c2dfb04389da60417defd92f"
+    "public/images/optimized/shoes009.webp": "89adda23b763d5161726ec406ca3d6ad70125465c2dfb04389da60417defd92f",
+    "assets/sprites/hair010.png": "73417769c1e6367d37d2ee617f724d57ea66d55c9773572b5703bffd73785528",
+    "public/images/thumbnails/hair010.png": "9fa0f6f266812ca6db26ae5528d5c49fd9d3a02bbb81b5d4ffa105b314c913d3",
+    "assets/sprites/dress010.png": "49c393ef0dfb52747ec717680f5ae6c3eef50c5708df7e02ccf5521cd1c8db79",
+    "public/images/thumbnails/dress010.png": "c251b3e0dc754c45fb360594a2d93c3ec26fbcc59f7b3395296dd3dd8117d535",
+    "assets/sprites/shoes010.png": "17efa5ccb497e77ea02eb230775769914ce93a3e838f3ae11d6d48eecc8d3a07",
+    "public/images/thumbnails/shoes010.png": "ff4441b3dfc2f39b00583da335566d6b8cf59d5ad6f8bba93b8ec1653818ebae",
+    "public/images/optimized/hair010.webp": "65d5c42a39476974fffd66223d61dee1a179aeec948ed2c0df2f73e431ad9360",
+    "public/images/optimized/dress010.webp": "fd8eea67dc4f216c2ab0faf5a2b51a6518afc0d645ba2e6cddf143c8c175de5a",
+    "public/images/optimized/shoes010.webp": "954c34c89da59815d833250715c09c20433c9574dd860e6d85cc8916a621c78b"
   }
 }

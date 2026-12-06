@@ -90,6 +90,15 @@ const catalog: Catalog = {
       placement: sharedSpritePlacement,
     },
     {
+      id: "dress010",
+      category: "dress",
+      label: "Dress 010",
+      source: "assets/sprites/dress010.png",
+      thumbnailSource: "images/thumbnails/dress010.png",
+      thumbnail: { x: 1184, y: 915, width: 1026, height: 888 },
+      placement: sharedSpritePlacement,
+    },
+    {
       id: "gloves006",
       category: "gloves",
       label: "Gloves 006",
@@ -189,6 +198,16 @@ const catalog: Catalog = {
       source: "assets/sprites/hair009.png",
       thumbnailSource: "images/thumbnails/hair009.png",
       thumbnail: { x: 1242, y: 591, width: 371, height: 537 },
+      placement: sharedSpritePlacement,
+      hairPosition: "front",
+    },
+    {
+      id: "hair010",
+      category: "hair",
+      label: "Hair 010",
+      source: "assets/sprites/hair010.png",
+      thumbnailSource: "images/thumbnails/hair010.png",
+      thumbnail: { x: 1196, y: 598, width: 437, height: 671 },
       placement: sharedSpritePlacement,
       hairPosition: "front",
     },
@@ -331,6 +350,15 @@ const catalog: Catalog = {
       source: "assets/sprites/shoes009.png",
       thumbnailSource: "images/thumbnails/shoes009.png",
       thumbnail: { x: 1261, y: 2489, width: 446, height: 192 },
+      placement: sharedSpritePlacement,
+    },
+    {
+      id: "shoes010",
+      category: "shoes",
+      label: "Shoes 010",
+      source: "assets/sprites/shoes010.png",
+      thumbnailSource: "images/thumbnails/shoes010.png",
+      thumbnail: { x: 1260, y: 2429, width: 443, height: 260 },
       placement: sharedSpritePlacement,
     },
     {
@@ -544,6 +572,17 @@ const catalog: Catalog = {
         pub: "pub003",
         shoes: "shoes009",
         top: "top009"
+      },
+    },
+  
+    {
+      id: "010",
+      label: "Outfit 010",
+      items: {
+        dress: "dress010",
+        hair: "hair010",
+        pub: "pub003",
+        shoes: "shoes010"
       },
     }
   ],
