@@ -190,7 +190,7 @@ const catalog: Catalog = {
       thumbnailSource: "images/thumbnails/hair009.png",
       thumbnail: { x: 1242, y: 591, width: 371, height: 537 },
       placement: sharedSpritePlacement,
-      hairPosition: "back",
+      hairPosition: "front",
     },
     {
       id: "pant002",
