@@ -173,6 +173,16 @@ const catalog: Catalog = {
       hairPosition: "back",
     },
     {
+      id: "hair008",
+      category: "hair",
+      label: "Hair 008",
+      source: "assets/sprites/hair008.png",
+      thumbnailSource: "images/thumbnails/hair008.png",
+      thumbnail: { x: 1265, y: 557, width: 397, height: 387 },
+      placement: sharedSpritePlacement,
+      hairPosition: "back",
+    },
+    {
       id: "pant002",
       category: "pant",
       label: "Pant 002",
@@ -193,6 +203,15 @@ const catalog: Catalog = {
       source: "assets/sprites/pant003.png",
       thumbnailSource: "images/thumbnails/pant003.png",
       thumbnail: { x: 1226, y: 1432, width: 522, height: 878 },
+      placement: sharedSpritePlacement,
+    },
+    {
+      id: "pant008",
+      category: "pant",
+      label: "Pant 008",
+      source: "assets/sprites/pant008.png",
+      thumbnailSource: "images/thumbnails/pant008.png",
+      thumbnail: { x: 1306, y: 1428, width: 464, height: 416 },
       placement: sharedSpritePlacement,
     },
     {
@@ -278,6 +297,15 @@ const catalog: Catalog = {
       placement: sharedSpritePlacement,
     },
     {
+      id: "shoes008",
+      category: "shoes",
+      label: "Shoes 008",
+      source: "assets/sprites/shoes008.png",
+      thumbnailSource: "images/thumbnails/shoes008.png",
+      thumbnail: { x: 1253, y: 2121, width: 444, height: 550 },
+      placement: sharedSpritePlacement,
+    },
+    {
       id: "tatoo003",
       category: "tatoo",
       label: "Tatoo 003",
@@ -311,6 +339,15 @@ const catalog: Catalog = {
       placement: sharedSpritePlacement,
     },
 
+    {
+      id: "top008",
+      category: "top",
+      label: "Top 008",
+      source: "assets/sprites/top008.png",
+      thumbnailSource: "images/thumbnails/top008.png",
+      thumbnail: { x: 1248, y: 929, width: 472, height: 439 },
+      placement: sharedSpritePlacement,
+    },
     {
       id: "slip004",
       category: "slip",
@@ -448,6 +485,18 @@ const catalog: Catalog = {
         tights: "tights007",
       },
     },
+  
+    {
+      id: "008",
+      label: "Outfit 008",
+      items: {
+        hair: "hair008",
+        pant: "pant008",
+        pub: "pub003",
+        shoes: "shoes008",
+        top: "top008"
+      },
+    }
   ],
 };
 export default catalog;

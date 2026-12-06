@@ -17,6 +17,7 @@ Only the standard library is needed to check the outputs; Pillow is needed to bu
 import hashlib
 import json
 import os
+import re
 import struct
 import sys
 from concurrent.futures import ProcessPoolExecutor
@@ -91,13 +92,31 @@ def validate_pending_images(paths):
     return problems
 
 
+def _parse_manifest_object_literal(text, path):
+    """Parse the TypeScript manifest object literal into Python data."""
+    start = text.find("{")
+    end = text.rfind("}")
+    if start == -1 or end == -1 or end < start:
+        raise ValueError(f"{path}: missing TypeScript object literal.")
+    body = text[start:end + 1]
+    normalized = re.sub(r",(\s*[}\]])", r"\1", body)
+    normalized = re.sub(r"([{\[,]\s*)([A-Za-z_][A-Za-z0-9_]*)\s*:", r'\1"\2":', normalized)
+    try:
+        return json.loads(normalized)
+    except json.JSONDecodeError as error:
+        raise ValueError(
+            f"{path}: invalid TypeScript manifest object literal ({error.msg} at line {error.lineno}, "
+            f"column {error.colno})."
+        ) from error
+
+
 def load_manifest(path=None):
-    """Read the generated sprite manifest, or return None when it is absent."""
+    """Read the generated TypeScript sprite manifest, or return None when it is absent."""
     path = path or MANIFEST_PATH
     if not path.exists():
         return None
     text = path.read_text(encoding="utf-8")
-    return json.loads(text[text.index("{"):text.rindex("}") + 1])
+    return _parse_manifest_object_literal(text, path)
 
 
 def manifest_text(manifest):
@@ -108,6 +127,7 @@ def manifest_text(manifest):
         "/**\n"
         " * Generated WebP URLs and crop geometry, keyed by catalog PNG source paths.\n"
         " * Has no runtime dependencies; exports spriteManifest as the default value.\n"
+        " * This is a TypeScript module (not JSON); scripts parse its object literal.\n"
         " * Regenerate through scripts/optimize-sprites.py; see src/types.ts for its contract.\n"
         " * @module data/sprite-manifest\n"
         " */\n"

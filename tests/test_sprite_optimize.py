@@ -19,6 +19,48 @@ def write_png_header(path, width, height):
 
 
 class SpriteOptimizeTest(unittest.TestCase):
+    def test_load_manifest_accepts_typescript_object_literal_format(self):
+        with tempfile.TemporaryDirectory() as directory:
+            manifest_path = Path(directory) / "sprite-manifest.ts"
+            manifest_path.write_text(
+                """// Generated
+const spriteManifest: Types.SpriteManifest = {
+  version: 1,
+  document: {
+    width: 3322,
+    height: 3254,
+  },
+  settings: {
+    scale: 0.5,
+    quality: 85,
+    lossless: false,
+  },
+  sprites: {
+    "assets/sprites/background.png": {
+      file: "images/optimized/background.webp",
+      x: 0,
+      y: 0,
+      width: 3322,
+      height: 3254,
+      sourceHash: "abc123",
+    },
+  },
+};
+export default spriteManifest;
+""",
+                encoding="utf-8",
+            )
+
+            manifest = sprite_optimize.load_manifest(manifest_path)
+
+            self.assertEqual(manifest["version"], 1)
+            self.assertEqual(manifest["document"]["width"], 3322)
+            self.assertIn("assets/sprites/background.png", manifest["sprites"])
+            self.assertEqual(
+                manifest["sprites"]["assets/sprites/background.png"]["file"],
+                "images/optimized/background.webp",
+            )
+
     def test_stages_new_sprite_and_merges_manifest_without_writing_live_manifest(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
